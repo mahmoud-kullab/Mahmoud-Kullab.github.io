@@ -14,8 +14,6 @@
   --accent: #00d2ff;
   --accent-soft: rgba(0, 210, 255, 0.12);
   --accent2: #0066ff;
-  --emerald: #00e676;
-  --emerald-soft: rgba(0, 230, 118, 0.12);
   --amber: #ffab00;
   --text: #f0f6ff;
   --muted: #8aa2c4;
@@ -48,7 +46,7 @@ html[lang="ar"] .en { display: none !important; }
   top: 0; left: 0;
   height: 3px;
   width: 0%;
-  background: linear-gradient(90deg, var(--accent), var(--emerald));
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
   z-index: 2000;
   box-shadow: 0 0 12px var(--accent);
   transition: width 0.1s ease-out;
@@ -262,13 +260,13 @@ nav {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  background: var(--emerald-soft);
-  border: 1px solid rgba(0, 230, 118, 0.4);
+  background: var(--accent-soft);
+  border: 1px solid rgba(0, 210, 255, 0.4);
   border-radius: 100px;
   padding: 0.38rem 1.15rem;
   font-size: 0.78rem;
   font-weight: 700;
-  color: var(--emerald);
+  color: var(--accent);
   letter-spacing: 0.06em;
   text-transform: uppercase;
   margin-bottom: 1.3rem;
@@ -277,8 +275,8 @@ nav {
   content: '';
   width: 8px; height: 8px;
   border-radius: 50%;
-  background: var(--emerald);
-  box-shadow: 0 0 10px var(--emerald);
+  background: var(--accent);
+  box-shadow: 0 0 10px var(--accent);
   animation: pulse 2s infinite;
 }
 @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.35; transform: scale(1.45); } }
@@ -292,7 +290,7 @@ nav {
 }
 html[lang="ar"] .hero h1 { font-family: 'Cairo', sans-serif; line-height: 1.22; }
 .gradient-text {
-  background: linear-gradient(90deg, #ffffff 0%, var(--accent) 55%, #00e676 100%);
+  background: linear-gradient(90deg, #ffffff 0%, var(--accent) 60%, #4facfe 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -397,14 +395,14 @@ html[lang="ar"] .hero h1 { font-family: 'Cairo', sans-serif; line-height: 1.22; 
   text-align: left;
 }
 .code-block .c-key { color: var(--accent); }
-.code-block .c-str { color: var(--emerald); }
+.code-block .c-str { color: #80e5ff; }
 .code-block .c-num { color: var(--amber); }
 
 .latest-cert-banner {
   margin-top: 1.1rem;
   padding: 0.95rem 1.15rem;
-  background: linear-gradient(90deg, rgba(0, 210, 255, 0.1), rgba(0, 230, 118, 0.1));
-  border: 1px solid rgba(0, 230, 118, 0.4);
+  background: rgba(0, 210, 255, 0.08);
+  border: 1px solid rgba(0, 210, 255, 0.35);
   border-radius: 14px;
   display: flex;
   align-items: center;
@@ -413,7 +411,7 @@ html[lang="ar"] .hero h1 { font-family: 'Cairo', sans-serif; line-height: 1.22; 
 }
 .lcb-text h4 {
   font-size: 0.88rem;
-  color: var(--emerald);
+  color: var(--accent);
   margin-bottom: 0.1rem;
 }
 .lcb-text p {
@@ -422,7 +420,7 @@ html[lang="ar"] .hero h1 { font-family: 'Cairo', sans-serif; line-height: 1.22; 
   font-weight: 600;
 }
 .lcb-btn {
-  background: var(--emerald);
+  background: var(--accent);
   color: #030812;
   font-size: 0.76rem;
   font-weight: 800;
@@ -432,7 +430,7 @@ html[lang="ar"] .hero h1 { font-family: 'Cairo', sans-serif; line-height: 1.22; 
   white-space: nowrap;
   transition: all 0.2s;
 }
-.lcb-btn:hover { transform: scale(1.04); box-shadow: 0 0 14px rgba(0, 230, 118, 0.4); }
+.lcb-btn:hover { transform: scale(1.04); box-shadow: var(--glow-subtle); }
 
 section {
   position: relative;
@@ -583,7 +581,7 @@ html[lang="ar"] .skill-category { font-family: 'Cairo', sans-serif; }
 }
 .proficiency-fill {
   height: 100%;
-  background: linear-gradient(90deg, var(--accent), var(--emerald));
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
   border-radius: 100px;
 }
 
@@ -607,9 +605,9 @@ html[lang="ar"] .skill-category { font-family: 'Cairo', sans-serif; }
   border-color: var(--accent);
 }
 .tag.core {
-  background: var(--emerald-soft);
-  border-color: rgba(0, 230, 118, 0.45);
-  color: #b9f6ca;
+  background: rgba(0, 210, 255, 0.14);
+  border-color: rgba(0, 210, 255, 0.45);
+  color: var(--accent);
   font-weight: 700;
 }
 
@@ -631,7 +629,7 @@ html[lang="ar"] .skill-category { font-family: 'Cairo', sans-serif; }
 .project-card.flagship {
   grid-column: 1 / -1;
   background: linear-gradient(155deg, rgba(12, 30, 62, 0.92), rgba(8, 18, 38, 0.88));
-  border-color: rgba(0, 210, 255, 0.45);
+  border-color: rgba(0, 210, 255, 0.4);
 }
 .project-card:hover {
   border-color: var(--accent);
@@ -712,7 +710,7 @@ html[lang="ar"] .project-title { font-family: 'Cairo', sans-serif; }
   padding: 0.3rem 0.65rem;
   border-radius: 6px;
 }
-.pipe-step.ai { border-color: var(--emerald); color: var(--emerald); background: var(--emerald-soft); }
+.pipe-step.ai { border-color: var(--accent); color: var(--accent); background: rgba(0, 210, 255, 0.15); }
 .pipe-arrow { color: var(--accent); font-weight: 700; }
 
 .project-features {
@@ -794,11 +792,6 @@ html[lang="ar"] .project-title { font-family: 'Cairo', sans-serif; }
   flex-direction: column;
   justify-content: space-between;
 }
-.cert-card.ccna-featured {
-  border-color: rgba(0, 230, 118, 0.55);
-  background: linear-gradient(145deg, rgba(6, 32, 46, 0.92), rgba(8, 18, 38, 0.9));
-  box-shadow: 0 0 22px rgba(0, 230, 118, 0.12);
-}
 .cert-card:hover {
   border-color: var(--border-strong);
   transform: translateY(-4px);
@@ -819,12 +812,6 @@ html[lang="ar"] .project-title { font-family: 'Cairo', sans-serif; }
   background: rgba(0, 210, 255, 0.1);
   color: var(--accent);
   border: 1px solid rgba(0, 210, 255, 0.22);
-}
-.cert-tag.emerald {
-  background: var(--emerald-soft);
-  color: var(--emerald);
-  border-color: rgba(0, 230, 118, 0.4);
-  font-weight: 700;
 }
 .cert-name {
   font-weight: 700;
@@ -990,7 +977,7 @@ html[lang="ar"] .contact-item:hover { transform: translateX(-5px); }
   content: '';
   position: absolute;
   top: 0; left: 0; width: 100%; height: 4px;
-  background: linear-gradient(90deg, var(--accent), var(--emerald));
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
 }
 .secure-box h3 {
   font-family: 'Syne', sans-serif;
@@ -1009,7 +996,7 @@ html[lang="ar"] .secure-box h3 { font-family: 'Cairo', sans-serif; }
   position: fixed;
   bottom: 24px;
   right: 24px;
-  background: var(--emerald);
+  background: var(--accent);
   color: #030812;
   font-weight: 800;
   padding: 0.75rem 1.3rem;
@@ -1140,7 +1127,7 @@ footer {
         </div>
         <div class="terminal-tabs">
           <button class="t-tab active" onclick="switchTab('tab-status', this)">status.sh</button>
-          <button class="t-tab" onclick="switchTab('tab-ccna', this)">ccna_badge.json</button>
+          <button class="t-tab" onclick="switchTab('tab-ccna', this)">ccna_srwe.json</button>
           <button class="t-tab" onclick="switchTab('tab-nids', this)">nids_ai.py</button>
         </div>
       </div>
@@ -1168,11 +1155,11 @@ footer {
         <div id="tab-ccna" class="t-pane">
           <div class="code-block">
 {<br>
-&nbsp;&nbsp;<span class="c-key">"credential"</span>: <span class="c-str">"CCNA: Introduction to Networks"</span>,<br>
+&nbsp;&nbsp;<span class="c-key">"credential"</span>: <span class="c-str">"CCNA: Switching, Routing & Wireless"</span>,<br>
 &nbsp;&nbsp;<span class="c-key">"issuer"</span>: <span class="c-str">"Cisco Networking Academy — UCAS"</span>,<br>
-&nbsp;&nbsp;<span class="c-key">"issued_date"</span>: <span class="c-str">"2026-10-25"</span>,<br>
-&nbsp;&nbsp;<span class="c-key">"cert_id"</span>: <span class="c-str">"2ad6c4b5-a762-4912-b245-695d6203a854"</span>,<br>
-&nbsp;&nbsp;<span class="c-key">"skills"</span>: [<span class="c-str">"Routing"</span>, <span class="c-str">"Switching"</span>, <span class="c-str">"IPv4/IPv6"</span>, <span class="c-str">"NetSec"</span>]<br>
+&nbsp;&nbsp;<span class="c-key">"issued_date"</span>: <span class="c-str">"2026-11-11"</span>,<br>
+&nbsp;&nbsp;<span class="c-key">"cert_id"</span>: <span class="c-str">"3a25073c-bd10-4bde-972d-7940226f342c"</span>,<br>
+&nbsp;&nbsp;<span class="c-key">"skills"</span>: [<span class="c-str">"VLANs"</span>, <span class="c-str">"STP"</span>, <span class="c-str">"WLAN/WLC"</span>, <span class="c-str">"L2 Security"</span>]<br>
 }
           </div>
         </div>
@@ -1189,11 +1176,11 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
 
         <div class="latest-cert-banner">
           <div class="lcb-text">
-            <h4><span class="en">★ NEW VERIFIED CISCO BADGE</span><span class="ar">★ أحدث شارة معتمدة من سيسكو</span></h4>
-            <p>CCNA: Introduction to Networks (Oct 2026)</p>
+            <h4><span class="en">LATEST CISCO CREDENTIAL</span><span class="ar">أحدث شهادة معتمدة من سيسكو</span></h4>
+            <p>CCNA: Switching, Routing & Wireless Essentials (Nov 2026)</p>
           </div>
-          <a href="https://www.credly.com/badges/878aa9ff-d2a1-4dcc-b295-3363b6825271/public_url" target="_blank" class="lcb-btn">
-            <span class="en">Verify Credly ↗</span><span class="ar">تحقق عبر Credly ↗</span>
+          <a href="https://drive.google.com/drive/folders/10IcPKqgIAz5V0YXPwwA5WdnrLqLFM9kP?usp=sharing" target="_blank" class="lcb-btn">
+            <span class="en">View Archive ↗</span><span class="ar">عرض الشهادة ↗</span>
           </a>
         </div>
       </div>
@@ -1231,7 +1218,7 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
         <div class="stat-label"><span class="en">Years Field Experience</span><span class="ar">سنوات خبرة عملية</span></div>
       </div>
       <div class="stat-card">
-        <span class="stat-num">19+</span>
+        <span class="stat-num">20+</span>
         <div class="stat-label"><span class="en">Verified Credentials</span><span class="ar">شهادة وشارة دولية</span></div>
       </div>
       <div class="stat-card">
@@ -1262,15 +1249,15 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
           <div class="skill-icon">🌐</div>
           <div class="skill-category"><span class="en">Network Engineering (Cisco)</span><span class="ar">هندسة الشبكات وسيسكو</span></div>
         </div>
-        <div class="proficiency-bar"><div class="proficiency-fill" style="width: 92%"></div></div>
+        <div class="proficiency-bar"><div class="proficiency-fill" style="width: 95%"></div></div>
         <div class="skill-tags">
-          <span class="tag core">CCNA: ITN Certified</span>
-          <span class="tag">Router & Switch Config</span>
-          <span class="tag">IPv4 / IPv6 Subnetting</span>
-          <span class="tag">OSI & TCP/IP Models</span>
-          <span class="tag">Ethernet & VLANs</span>
+          <span class="tag core">CCNA: ITN & SRWE</span>
+          <span class="tag">VLANs & Inter-VLAN Routing</span>
+          <span class="tag">STP & EtherChannel</span>
+          <span class="tag">WLANs & WLC Security</span>
+          <span class="tag">Layer 2 Switch Security</span>
+          <span class="tag">IPv4/IPv6 Static Routing</span>
           <span class="tag">Cisco Packet Tracer</span>
-          <span class="tag">Connectivity Troubleshooting</span>
         </div>
       </div>
     </div>
@@ -1362,7 +1349,7 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
               </div>
             </div>
           </div>
-          <span class="cert-tag emerald"><span class="en">★ Capstone Project — UCAS</span><span class="ar">★ مشروع التخرج المعتمد — UCAS</span></span>
+          <span class="cert-tag"><span class="en">Capstone Project — UCAS</span><span class="ar">مشروع التخرج المعتمد — UCAS</span></span>
         </div>
 
         <p class="project-desc en">An end-to-end intelligent network defense architecture that captures live network traffic, extracts 42 flow features, classifies known attacks with high precision, detects unseen zero-day anomalies, and automatically blocks malicious IPs while streaming alerts to a real-time dark-mode SOC Dashboard.</p>
@@ -1451,17 +1438,17 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
   <div class="section-header">
     <div>
       <span class="section-label"><span class="en">04 // Verified Credentials Vault</span><span class="ar">04 // خزنة الشهادات والاعتمادات الموثقة</span></span>
-      <h2 class="section-title"><span class="en">Certifications & Badges (19+)</span><span class="ar">الشهادات والشارات الدولية (+19)</span></h2>
+      <h2 class="section-title"><span class="en">Certifications & Badges (20+)</span><span class="ar">الشهادات والشارات الدولية (+20)</span></h2>
     </div>
   </div>
 
   <div class="vault-controls">
     <div class="cert-filters">
       <button class="filter-btn active" onclick="filterCerts('all', this)">
-        <span class="en">All (19)</span><span class="ar">الكل (19)</span>
+        <span class="en">All (20)</span><span class="ar">الكل (20)</span>
       </button>
       <button class="filter-btn" onclick="filterCerts('network', this)">
-        <span class="en">🌐 Cisco & Networking (6)</span><span class="ar">🌐 الشبكات وسيسكو (6)</span>
+        <span class="en">🌐 Cisco & Networking (7)</span><span class="ar">🌐 الشبكات وسيسكو (7)</span>
       </button>
       <button class="filter-btn" onclick="filterCerts('cyber', this)">
         <span class="en">🛡️ CyberSec & Linux (5)</span><span class="ar">🛡️ الأمن السيبراني ولينكس (5)</span>
@@ -1474,16 +1461,32 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
       </button>
     </div>
 
-    <input type="text" id="certSearchInput" class="cert-search" oninput="updateCertDisplay()" placeholder="🔍 Search certificates (e.g. CCNA, Excel, NVIDIA)...">
+    <input type="text" id="certSearchInput" class="cert-search" oninput="updateCertDisplay()" placeholder="🔍 Search certificates (e.g. CCNA, SRWE, Excel)...">
   </div>
 
   <div class="certs-grid" id="certsGrid">
 
-    <!-- 1. CCNA: Introduction to Networks -->
-    <div class="cert-card ccna-featured" data-category="network">
+    <!-- 1. CCNA: Switching, Routing, and Wireless Essentials (SRWE) -->
+    <div class="cert-card" data-category="network">
       <div>
         <div class="cert-top">
-          <span class="cert-tag emerald">★ NEW · CCNA Track 1</span>
+          <span class="cert-tag">CCNA Track 2</span>
+          <span class="cert-tag">ID: 3a25073c</span>
+        </div>
+        <div class="cert-name">CCNA: Switching, Routing, and Wireless Essentials (SRWE)</div>
+        <div class="cert-issuer">Cisco Networking Academy — UCAS (Instructor: Eid Elagha)</div>
+      </div>
+      <div class="cert-footer">
+        <span class="cert-date">Nov 11, 2026</span>
+        <a class="cert-verify" href="https://drive.google.com/drive/folders/10IcPKqgIAz5V0YXPwwA5WdnrLqLFM9kP?usp=sharing" target="_blank">✓ View Certificate ↗</a>
+      </div>
+    </div>
+
+    <!-- 2. CCNA: Introduction to Networks (ITN) -->
+    <div class="cert-card" data-category="network">
+      <div>
+        <div class="cert-top">
+          <span class="cert-tag">CCNA Track 1</span>
           <span class="cert-tag">ID: 2ad6c4b5</span>
         </div>
         <div class="cert-name">CCNA: Introduction to Networks (ITN)</div>
@@ -1495,11 +1498,11 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
       </div>
     </div>
 
-    <!-- 2. Data Entry in Microsoft Excel (NEW) -->
-    <div class="cert-card ccna-featured" data-category="business">
+    <!-- 3. Data Entry in Microsoft Excel -->
+    <div class="cert-card" data-category="business">
       <div>
         <div class="cert-top">
-          <span class="cert-tag emerald">★ NEW · Data Management</span>
+          <span class="cert-tag">Data Management</span>
           <span class="cert-tag">ID: EWAVM2A53AFY</span>
         </div>
         <div class="cert-name">Data Entry in Microsoft Excel (إدخال البيانات في مايكروسوفت إكسل)</div>
@@ -1511,7 +1514,7 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
       </div>
     </div>
 
-    <!-- 3. NVIDIA AI on Jetson Nano -->
+    <!-- 4. NVIDIA AI on Jetson Nano -->
     <div class="cert-card" data-category="ai">
       <div>
         <div class="cert-top">
@@ -1527,7 +1530,7 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
       </div>
     </div>
 
-    <!-- 4. HP LIFE Business Email -->
+    <!-- 5. HP LIFE Business Email -->
     <div class="cert-card" data-category="business">
       <div>
         <div class="cert-top">
@@ -1542,7 +1545,7 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
       </div>
     </div>
 
-    <!-- 5. Cisco Networking Basics -->
+    <!-- 6. Cisco Networking Basics -->
     <div class="cert-card" data-category="network">
       <div>
         <div class="cert-top">
@@ -1557,7 +1560,7 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
       </div>
     </div>
 
-    <!-- 6. Nmap Live Host Discovery -->
+    <!-- 7. Nmap Live Host Discovery -->
     <div class="cert-card" data-category="cyber">
       <div>
         <div class="cert-top">
@@ -1572,7 +1575,7 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
       </div>
     </div>
 
-    <!-- 7. Getting Started with Cisco Packet Tracer (Instructor-Led) -->
+    <!-- 8. Getting Started with Cisco Packet Tracer (Instructor-Led) -->
     <div class="cert-card" data-category="network">
       <div>
         <div class="cert-top">
@@ -1587,7 +1590,7 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
       </div>
     </div>
 
-    <!-- 8. Active Reconnaissance -->
+    <!-- 9. Active Reconnaissance -->
     <div class="cert-card" data-category="cyber">
       <div>
         <div class="cert-top">
@@ -1602,7 +1605,7 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
       </div>
     </div>
 
-    <!-- 9. Passive Reconnaissance -->
+    <!-- 10. Passive Reconnaissance -->
     <div class="cert-card" data-category="cyber">
       <div>
         <div class="cert-top">
@@ -1617,7 +1620,7 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
       </div>
     </div>
 
-    <!-- 10. ICDL Base Specialization -->
+    <!-- 11. ICDL Base Specialization -->
     <div class="cert-card" data-category="business">
       <div>
         <div class="cert-top">
@@ -1632,7 +1635,7 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
       </div>
     </div>
 
-    <!-- 11. Getting Started with Cisco Packet Tracer (Self-Paced) -->
+    <!-- 12. Getting Started with Cisco Packet Tracer (Self-Paced) -->
     <div class="cert-card" data-category="network">
       <div>
         <div class="cert-top">
@@ -1647,7 +1650,7 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
       </div>
     </div>
 
-    <!-- 12. Introduction to Packet Tracer Badge -->
+    <!-- 13. Introduction to Packet Tracer Badge -->
     <div class="cert-card" data-category="network">
       <div>
         <div class="cert-top">
@@ -1662,7 +1665,7 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
       </div>
     </div>
 
-    <!-- 13. Linux Fundamentals Badge -->
+    <!-- 14. Linux Fundamentals Badge -->
     <div class="cert-card" data-category="cyber">
       <div>
         <div class="cert-top">
@@ -1677,7 +1680,7 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
       </div>
     </div>
 
-    <!-- 14. Networking Fundamentals (UCAS) -->
+    <!-- 15. Networking Fundamentals (UCAS) -->
     <div class="cert-card" data-category="network">
       <div>
         <div class="cert-top">
@@ -1692,7 +1695,7 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
       </div>
     </div>
 
-    <!-- 15. Java Programming & CompTIA A+ -->
+    <!-- 16. Java Programming & CompTIA A+ -->
     <div class="cert-card" data-category="ai">
       <div>
         <div class="cert-top">
@@ -1707,7 +1710,7 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
       </div>
     </div>
 
-    <!-- 16. Offensive Security Intro -->
+    <!-- 17. Offensive Security Intro -->
     <div class="cert-card" data-category="cyber">
       <div>
         <div class="cert-top">
@@ -1722,7 +1725,7 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
       </div>
     </div>
 
-    <!-- 17. Canva for Beginners -->
+    <!-- 18. Canva for Beginners -->
     <div class="cert-card" data-category="business">
       <div>
         <div class="cert-top">
@@ -1737,7 +1740,7 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
       </div>
     </div>
 
-    <!-- 18. Advanced English Language Courses -->
+    <!-- 19. Advanced English Language Courses -->
     <div class="cert-card" data-category="business">
       <div>
         <div class="cert-top">
@@ -1752,7 +1755,7 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
       </div>
     </div>
 
-    <!-- 19. Professional Home Electrician Diploma -->
+    <!-- 20. Professional Home Electrician Diploma -->
     <div class="cert-card" data-category="business">
       <div>
         <div class="cert-top">
@@ -1771,8 +1774,8 @@ mitigation = <span class="c-str">"Live Scapy -> FastAPI -> iptables DROP"</span>
 
   <div style="text-align: center; margin-top: 2.6rem;" id="toggleBtnContainer">
     <button onclick="toggleCerts()" id="toggleCertsBtn" class="btn-outline">
-      <span class="en">⬇ Show All 19 Credentials</span>
-      <span class="ar">⬇ عرض جميع الشهادات (19)</span>
+      <span class="en">⬇ Show All 20 Credentials</span>
+      <span class="ar">⬇ عرض جميع الشهادات (20)</span>
     </button>
   </div>
 </section>
@@ -1956,8 +1959,8 @@ function toggleLang() {
   document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
   document.getElementById('langBtn').textContent = currentLang === 'en' ? 'عربي' : 'English';
   document.getElementById('certSearchInput').placeholder = currentLang === 'en'
-    ? '🔍 Search certificates (e.g. CCNA, Excel, NVIDIA)...'
-    : '🔍 ابحث في الشهادات (مثال: CCNA, Excel, NVIDIA)...';
+    ? '🔍 Search certificates (e.g. CCNA, SRWE, Excel)...'
+    : '🔍 ابحث في الشهادات (مثال: CCNA, SRWE, Excel)...';
   updateCertDisplay();
 }
 
@@ -2016,9 +2019,9 @@ function updateCertDisplay() {
   if (activeCategory === 'all' && !query) {
     toggleContainer.style.display = 'block';
     if (currentLang === 'en') {
-      toggleBtn.innerHTML = certsExpanded ? '⬆ Show Top 6 Only' : '⬇ Show All 19 Credentials';
+      toggleBtn.innerHTML = certsExpanded ? '⬆ Show Top 6 Only' : '⬇ Show All 20 Credentials';
     } else {
-      toggleBtn.innerHTML = certsExpanded ? '⬆ عرض أبرز 6 شهادات فقط' : '⬇ عرض جميع الشهادات (19)';
+      toggleBtn.innerHTML = certsExpanded ? '⬆ عرض أبرز 6 شهادات فقط' : '⬇ عرض جميع الشهادات (20)';
     }
   } else {
     toggleContainer.style.display = 'none';
